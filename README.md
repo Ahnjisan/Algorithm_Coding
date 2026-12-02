@@ -31,11 +31,11 @@ GitHub Actions가 solved.ac와 연동해 아래 **티어 · 스트릭 · 풀이 
 <a href="https://solved.ac/tom401"><img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=tom401" alt="solved.ac tier"/></a>
 
 <!-- SOLVEDAC:START -->
-<h3>⏳ 11일 연속! 오늘도 한 문제 풀고 이어가요</h3>
+<h3>🧊 오늘 한 문제 풀고 스트릭을 시작해요!</h3>
 
 | 현재 티어 | AC Rating | 푼 문제 | 현재 스트릭 | 최장 스트릭 |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src=".github/assets/tier/12.svg" height="18"/> **Gold IV** | **1072** | **286** | **11일** | **11일** |
+| <img src=".github/assets/tier/12.svg" height="18"/> **Gold IV** | **1072** | **286** | **0일** | **11일** |
 
 <sub>티어 · 레이팅: solved.ac 기준 · 푼 문제: solved.ac 기록(~2026.04) + 풀이 업로드 · 스트릭: 풀이 업로드(2026.11.20~) 기준</sub>
 <!-- SOLVEDAC:END -->
